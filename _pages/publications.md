@@ -21,8 +21,8 @@ author_profile: true
 1. A. Nishioka and Y. Kanno. Accelerated projected gradient method with adaptive step size for compliance minimization problem, JSIAM Letters, vol. 13, pp. 33-36 (2021). [https://doi.org/10.14495/jsiaml.13.33](https://doi.org/10.14495/jsiaml.13.33)
 
 # Preprints
-1. A. Nishioka. The minimum area translation cover for planar sets of diameter one. GitHub (AI-written preliminary manuscript with Lean formalization. I plan to revise the manuscript before submission).
- [https://github.com/nishioka97/minimum-area-translation-cover-proof](https://github.com/nishioka97/minimum-area-translation-cover-proof)
+1. A. Nishioka. The minimum area translation cover for planar sets of diameter one. Hexagon, 2612.01956v1. (AI-written preliminary manuscript with Lean formalization. I plan to revise the manuscript before submission to arXiv and a journal).
+ [https://hexagonmath.org/2612.01956v1](https://hexagonmath.org/2612.01956v1)
 1. A. Nishioka and Y. Kanno. A class of nonconvex semidefinite programming in which every KKT point is globally optimal. arXiv:2506.16739.
  [https://arxiv.org/abs/2506.16739](https://arxiv.org/abs/2506.16739)
 1. A. Nishioka. Pseudo-concave optimization of the first eigenvalue of elliptic operators with application to topology optimization by homogenization. arXiv:2503.02391.
