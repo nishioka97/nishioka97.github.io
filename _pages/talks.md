@@ -19,9 +19,9 @@ Industrial and Applied Mathematics, Japan, August 2023.
 
 Invited Talks
 ======
-1. 西岡暁．凸幾何学と形状最適化，One-Day Workshop in Shape Seminar: Optimization Theory and Related Topics，福岡，2026年12月12日．
-1. 西岡暁．形状最適化における一般化凸性と未解決問題，数理最適化で繋ぐ幾何解析と応用数学 第1回，名古屋，2026年9月11日．
-1. 西岡暁．行列と微分作用素の固有値最適化，日本オペレーションズ・リサーチ学会研究部会：最適化の理論とアルゴリズム（RAOTA）第10回研究会，東京，2025年6月15日．
+1. 西岡暁．凸幾何学と形状最適化，[One-Day Workshop in Shape Seminar: Optimization Theory and Related Topics](https://sites.google.com/view/shapeseminar)，福岡，2026年12月12日．
+1. 西岡暁．形状最適化における一般化凸性と未解決問題，[数理最適化で繋ぐ幾何解析と応用数学 第1回](https://sites.google.com/g.ecc.u-tokyo.ac.jp/26h01996/%E7%AC%AC1%E5%9B%9E)，名古屋，2026年9月11日．
+1. 西岡暁．行列と微分作用素の固有値最適化，[日本オペレーションズ・リサーチ学会研究部会：最適化の理論とアルゴリズム（RAOTA）第10回研究会](https://orsj.org/raota/)，東京，2025年6月15日．
 
 Japanese Conference
 ======
